@@ -1,0 +1,695 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		23192EBC1CEC05CBF78808A7 /* Pods_NagMe.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4EBE4818B159002E6DC74950 /* Pods_NagMe.framework */; };
+		42E3C907EED3EA10604C53D5 /* Pods_NagMe_NagMeUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5CCE443D5F41193A943FE55A /* Pods_NagMe_NagMeUITests.framework */; };
+		E244CC8F7866918E5E163AB9 /* Pods_NagMeTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7E9FFAF5EF1079B1FCCE185A /* Pods_NagMeTests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8E47A0C42E5938540091F8FE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8E47A0AE2E5938530091F8FE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8E47A0B52E5938530091F8FE;
+			remoteInfo = NagMe;
+		};
+		8E47A0CE2E5938540091F8FE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8E47A0AE2E5938530091F8FE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8E47A0B52E5938530091F8FE;
+			remoteInfo = NagMe;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0EFB3FCEA53D114BA6AB4B66 /* Pods-NagMe-NagMeUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NagMe-NagMeUITests.release.xcconfig"; path = "Target Support Files/Pods-NagMe-NagMeUITests/Pods-NagMe-NagMeUITests.release.xcconfig"; sourceTree = "<group>"; };
+		1B894FEE79FBF320A74D01D9 /* Pods-NagMeTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NagMeTests.debug.xcconfig"; path = "Target Support Files/Pods-NagMeTests/Pods-NagMeTests.debug.xcconfig"; sourceTree = "<group>"; };
+		30C1109E28ECE84DD00825A7 /* Pods-NagMe.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NagMe.release.xcconfig"; path = "Target Support Files/Pods-NagMe/Pods-NagMe.release.xcconfig"; sourceTree = "<group>"; };
+		3AF9EC6F4ABFFCA23D48553F /* Pods-NagMeTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NagMeTests.release.xcconfig"; path = "Target Support Files/Pods-NagMeTests/Pods-NagMeTests.release.xcconfig"; sourceTree = "<group>"; };
+		4EBE4818B159002E6DC74950 /* Pods_NagMe.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NagMe.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5CCE443D5F41193A943FE55A /* Pods_NagMe_NagMeUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NagMe_NagMeUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E9FFAF5EF1079B1FCCE185A /* Pods_NagMeTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NagMeTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C156AF767A5B4BC9987E0D6 /* Pods-NagMe-NagMeUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NagMe-NagMeUITests.debug.xcconfig"; path = "Target Support Files/Pods-NagMe-NagMeUITests/Pods-NagMe-NagMeUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		8E47A0B62E5938530091F8FE /* NagMe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NagMe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E47A0C32E5938540091F8FE /* NagMeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NagMeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E47A0CD2E5938540091F8FE /* NagMeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NagMeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0111F368F5611EA14B72A3F /* Pods-NagMe.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NagMe.debug.xcconfig"; path = "Target Support Files/Pods-NagMe/Pods-NagMe.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		8E47A0E12E5938DF0091F8FE /* Exceptions for "NagMe" folder in "NagMe" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+				Views/Create/LocationPickerView.swift,
+				Views/Create/RecurrencePickerView.swift,
+			);
+			target = 8E47A0B52E5938530091F8FE /* NagMe */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		8E47A0B82E5938530091F8FE /* NagMe */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8E47A0E12E5938DF0091F8FE /* Exceptions for "NagMe" folder in "NagMe" target */,
+			);
+			path = NagMe;
+			sourceTree = "<group>";
+		};
+		8E47A0C62E5938540091F8FE /* NagMeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NagMeTests;
+			sourceTree = "<group>";
+		};
+		8E47A0D02E5938540091F8FE /* NagMeUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NagMeUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8E47A0B32E5938530091F8FE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23192EBC1CEC05CBF78808A7 /* Pods_NagMe.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E47A0C02E5938540091F8FE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E244CC8F7866918E5E163AB9 /* Pods_NagMeTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E47A0CA2E5938540091F8FE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42E3C907EED3EA10604C53D5 /* Pods_NagMe_NagMeUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1C66CF7B6370FA9A881B2FCA /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				C0111F368F5611EA14B72A3F /* Pods-NagMe.debug.xcconfig */,
+				30C1109E28ECE84DD00825A7 /* Pods-NagMe.release.xcconfig */,
+				8C156AF767A5B4BC9987E0D6 /* Pods-NagMe-NagMeUITests.debug.xcconfig */,
+				0EFB3FCEA53D114BA6AB4B66 /* Pods-NagMe-NagMeUITests.release.xcconfig */,
+				1B894FEE79FBF320A74D01D9 /* Pods-NagMeTests.debug.xcconfig */,
+				3AF9EC6F4ABFFCA23D48553F /* Pods-NagMeTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		8E47A0AD2E5938530091F8FE = {
+			isa = PBXGroup;
+			children = (
+				8E47A0B82E5938530091F8FE /* NagMe */,
+				8E47A0C62E5938540091F8FE /* NagMeTests */,
+				8E47A0D02E5938540091F8FE /* NagMeUITests */,
+				8E47A0B72E5938530091F8FE /* Products */,
+				1C66CF7B6370FA9A881B2FCA /* Pods */,
+				D89F81E5DA912F67C1DCB4AC /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		8E47A0B72E5938530091F8FE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8E47A0B62E5938530091F8FE /* NagMe.app */,
+				8E47A0C32E5938540091F8FE /* NagMeTests.xctest */,
+				8E47A0CD2E5938540091F8FE /* NagMeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D89F81E5DA912F67C1DCB4AC /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4EBE4818B159002E6DC74950 /* Pods_NagMe.framework */,
+				5CCE443D5F41193A943FE55A /* Pods_NagMe_NagMeUITests.framework */,
+				7E9FFAF5EF1079B1FCCE185A /* Pods_NagMeTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8E47A0B52E5938530091F8FE /* NagMe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8E47A0D72E5938540091F8FE /* Build configuration list for PBXNativeTarget "NagMe" */;
+			buildPhases = (
+				CFB4D4BCBE1F9DF9B5F2F062 /* [CP] Check Pods Manifest.lock */,
+				8E47A0B22E5938530091F8FE /* Sources */,
+				8E47A0B32E5938530091F8FE /* Frameworks */,
+				8E47A0B42E5938530091F8FE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8E47A0B82E5938530091F8FE /* NagMe */,
+			);
+			name = NagMe;
+			productName = NagMe;
+			productReference = 8E47A0B62E5938530091F8FE /* NagMe.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8E47A0C22E5938540091F8FE /* NagMeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8E47A0DA2E5938540091F8FE /* Build configuration list for PBXNativeTarget "NagMeTests" */;
+			buildPhases = (
+				1E0E17D699A2C85D7044F83E /* [CP] Check Pods Manifest.lock */,
+				8E47A0BF2E5938540091F8FE /* Sources */,
+				8E47A0C02E5938540091F8FE /* Frameworks */,
+				8E47A0C12E5938540091F8FE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8E47A0C52E5938540091F8FE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8E47A0C62E5938540091F8FE /* NagMeTests */,
+			);
+			name = NagMeTests;
+			productName = NagMeTests;
+			productReference = 8E47A0C32E5938540091F8FE /* NagMeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8E47A0CC2E5938540091F8FE /* NagMeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8E47A0DD2E5938540091F8FE /* Build configuration list for PBXNativeTarget "NagMeUITests" */;
+			buildPhases = (
+				72DB1E26E3428C3B06F90A49 /* [CP] Check Pods Manifest.lock */,
+				8E47A0C92E5938540091F8FE /* Sources */,
+				8E47A0CA2E5938540091F8FE /* Frameworks */,
+				8E47A0CB2E5938540091F8FE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8E47A0CF2E5938540091F8FE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8E47A0D02E5938540091F8FE /* NagMeUITests */,
+			);
+			name = NagMeUITests;
+			productName = NagMeUITests;
+			productReference = 8E47A0CD2E5938540091F8FE /* NagMeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8E47A0AE2E5938530091F8FE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					8E47A0B52E5938530091F8FE = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					8E47A0C22E5938540091F8FE = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 8E47A0B52E5938530091F8FE;
+					};
+					8E47A0CC2E5938540091F8FE = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 8E47A0B52E5938530091F8FE;
+					};
+				};
+			};
+			buildConfigurationList = 8E47A0B12E5938530091F8FE /* Build configuration list for PBXProject "NagMe" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8E47A0AD2E5938530091F8FE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8E47A0B72E5938530091F8FE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8E47A0B52E5938530091F8FE /* NagMe */,
+				8E47A0C22E5938540091F8FE /* NagMeTests */,
+				8E47A0CC2E5938540091F8FE /* NagMeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8E47A0B42E5938530091F8FE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E47A0C12E5938540091F8FE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E47A0CB2E5938540091F8FE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1E0E17D699A2C85D7044F83E /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-NagMeTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		72DB1E26E3428C3B06F90A49 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-NagMe-NagMeUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		CFB4D4BCBE1F9DF9B5F2F062 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-NagMe-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8E47A0B22E5938530091F8FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E47A0BF2E5938540091F8FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E47A0C92E5938540091F8FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8E47A0C52E5938540091F8FE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8E47A0B52E5938530091F8FE /* NagMe */;
+			targetProxy = 8E47A0C42E5938540091F8FE /* PBXContainerItemProxy */;
+		};
+		8E47A0CF2E5938540091F8FE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8E47A0B52E5938530091F8FE /* NagMe */;
+			targetProxy = 8E47A0CE2E5938540091F8FE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8E47A0D52E5938540091F8FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = BA25S498Z5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8E47A0D62E5938540091F8FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = BA25S498Z5;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8E47A0D82E5938540091F8FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C0111F368F5611EA14B72A3F /* Pods-NagMe.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BA25S498Z5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NagMe/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.perezstack.NagMe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8E47A0D92E5938540091F8FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 30C1109E28ECE84DD00825A7 /* Pods-NagMe.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BA25S498Z5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NagMe/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.perezstack.NagMe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8E47A0DB2E5938540091F8FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1B894FEE79FBF320A74D01D9 /* Pods-NagMeTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BA25S498Z5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.perezstack.NagMeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NagMe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NagMe";
+			};
+			name = Debug;
+		};
+		8E47A0DC2E5938540091F8FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3AF9EC6F4ABFFCA23D48553F /* Pods-NagMeTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BA25S498Z5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.perezstack.NagMeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NagMe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NagMe";
+			};
+			name = Release;
+		};
+		8E47A0DE2E5938540091F8FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8C156AF767A5B4BC9987E0D6 /* Pods-NagMe-NagMeUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BA25S498Z5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.perezstack.NagMeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NagMe;
+			};
+			name = Debug;
+		};
+		8E47A0DF2E5938540091F8FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0EFB3FCEA53D114BA6AB4B66 /* Pods-NagMe-NagMeUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BA25S498Z5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.perezstack.NagMeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NagMe;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8E47A0B12E5938530091F8FE /* Build configuration list for PBXProject "NagMe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E47A0D52E5938540091F8FE /* Debug */,
+				8E47A0D62E5938540091F8FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8E47A0D72E5938540091F8FE /* Build configuration list for PBXNativeTarget "NagMe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E47A0D82E5938540091F8FE /* Debug */,
+				8E47A0D92E5938540091F8FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8E47A0DA2E5938540091F8FE /* Build configuration list for PBXNativeTarget "NagMeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E47A0DB2E5938540091F8FE /* Debug */,
+				8E47A0DC2E5938540091F8FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8E47A0DD2E5938540091F8FE /* Build configuration list for PBXNativeTarget "NagMeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E47A0DE2E5938540091F8FE /* Debug */,
+				8E47A0DF2E5938540091F8FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8E47A0AE2E5938530091F8FE /* Project object */;
+}
